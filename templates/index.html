@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Job Detection</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", Arial, sans-serif;
+            background: linear-gradient(135deg, #2b5876, #4e4376);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            width: 90%;
+            max-width: 450px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 30px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 25px;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            background: white;
+            color: #4e4376;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            background: #f2f2f2;
+        }
+
+        .admin {
+            background: #ffdd57;
+            color: #4e4376;
+        }
+
+        .admin:hover {
+            background: #ffe68a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Fake Job Detection</h1>
+        <p>Choose your login type to continue</p>
+
+        <a href="/user_login" class="btn">User Login</a>
+        <a href="/user_register" class="btn">User Register</a>
+        <a href="/admin_login" class="btn admin">Admin Login</a>
+    </div>
+
+</body>
+</html>
